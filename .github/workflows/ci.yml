@@ -18,3 +18,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: grep -q "v0.5.0" dist/index.html && echo "BUILD CHECK OK"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: task-manager-web
+          path: dist/
