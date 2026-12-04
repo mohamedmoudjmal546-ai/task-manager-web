@@ -16,3 +16,5 @@ jobs:
           node-version: 20
       - run: npm ci || npm install
       - run: npm test
+      - run: npm run build
+      - run: grep -q "v0.5.0" dist/index.html && echo "BUILD CHECK OK"
